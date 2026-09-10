@@ -1,6 +1,6 @@
 # Agent Shepherd — Releases
 
-Latest release: v0.2.25-rc9 — 2026-09-09T21:10:46Z
+Latest release: v0.2.25-rc10 — 2026-09-10T15:00:23Z
 
 Signed release artifacts for the [Agent Shepherd](https://agentshepherd.dev) CLI and MCP server.
 The product source is proprietary; this repository hosts downloadable binaries only.
